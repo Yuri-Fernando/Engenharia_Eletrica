@@ -1,0 +1,9 @@
+[submodule "QEE"]
+	path = QEE
+	url = https://github.com/Dubbern/QEE.git
+[submodule "Smart_Home"]
+	path = Smart_Home
+	url = https://github.com/Dubbern/Smart_Home.git
+[submodule "PAPIC"]
+	path = PAPIC
+	url = https://github.com/Dubbern/PAPIC.git
