@@ -1,4 +1,4 @@
-# ⚡ Engenharia Elétrica — Pesquisa, Desenvolvimento e Inovação
+# Engenharia Elétrica — Pesquisa, Desenvolvimento e Inovação
 
 ### Sistemas Embarcados · IoT · Instrumentação · QEE · Automação · Inteligência Artificial · Smart Energy
 
