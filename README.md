@@ -1,10 +1,18 @@
-# Engenharia Elétrica — Pesquisa, Desenvolvimento e Inovação
+# ⚡ Engenharia Elétrica — Pesquisa, Desenvolvimento e Inovação
 
 ### Sistemas Embarcados · IoT · Instrumentação · QEE · Automação · Inteligência Artificial · Smart Energy
 
+![tipo](https://img.shields.io/badge/tipo-hub%20de%20P%26D-2a78d6) ![subm%C3%B3dulos](https://img.shields.io/badge/subm%C3%B3dulos-3-2a78d6) ![licen%C3%A7a](https://img.shields.io/badge/licen%C3%A7a-n%C3%A3o%20definida-4a5563)
+
 ## 🔵 Status
 
-**Pesquisa / P&D — Repositório ativo que reúne linhas de pesquisa, projetos experimentais e desenvolvimento tecnológico em Engenharia Elétrica.**
+🔵 **Pesquisa / P&D — Repositório ativo que reúne linhas de pesquisa, projetos experimentais e desenvolvimento tecnológico em Engenharia Elétrica.**
+
+Os três submódulos (QEE, Smart_Home e PAPIC) têm ciclos próprios; o estado de cada um está na tabela de [Submódulos](#-submódulos) e no README do respectivo repositório.
+
+---
+
+## Descrição / Contexto
 
 Este repositório funciona como um **hub central** para projetos autorais originados na trajetória acadêmica e técnica em **Engenharia Elétrica**, reunindo diferentes frentes de desenvolvimento que compartilham uma mesma base tecnológica: sistemas físicos, aquisição de dados, processamento, conectividade, automação e inteligência.
 
@@ -77,6 +85,12 @@ Cada submódulo representa uma frente específica, mas todos compartilham concei
 ---
 
 ## 🧩 Submódulos
+
+| Submódulo | Repositório | Escopo | Estado (README do submódulo) |
+|---|---|---|---|
+| [`QEE/`](QEE) | [Dubbern/QEE](https://github.com/Dubbern/QEE) | Qualidade de Energia Elétrica: monitoramento, DSP e embarcados | 🔵 Pesquisa / P&D |
+| [`Smart_Home/`](Smart_Home) | [Dubbern/Smart_Home](https://github.com/Dubbern/Smart_Home) | Automação residencial experimental com IoT e IA | 🔵 Pesquisa / P&D |
+| [`PAPIC/`](PAPIC) | [Dubbern/PAPIC](https://github.com/Dubbern/PAPIC) | AQUA-SENSE: monitoramento óptico em linha de efluentes | 🔵 Pesquisa / P&D — etapa conceitual |
 
 ### ⚡ Qualidade de Energia Elétrica
 
@@ -543,10 +557,17 @@ O status detalhado de cada projeto deve ser consultado no README correspondente 
 
 ---
 
-## 👤 Autor
+## 🤖 Autor
 
 **Yuri Fernando Dubbern**
 
-Engenheiro de Dados · AI Engineer · Enterprise Automation · IaC · DevOps · Robótica e Automação
+Engenharia Elétrica · Ciência da Computação · Inteligência Artificial ·
+Sistemas Embarcados · Projeto de Hardware · Pesquisa e Desenvolvimento
 
 [LinkedIn](https://www.linkedin.com/in/yuridubbern) · [GitHub](https://github.com/Yuri-Fernando) · [Lattes](http://lattes.cnpq.br/7151392692642166) · [Linktree](https://linktr.ee/yuri.f.dubbern)
+
+---
+
+## Licença
+
+Sem licença definida no repositório; todos os direitos reservados ao autor.
