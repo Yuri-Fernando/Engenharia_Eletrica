@@ -46,24 +46,16 @@ Os principais objetivos são:
 
 O repositório está estruturado em três linhas principais.
 
-```text
-                    Engenharia Elétrica
-                           │
-             ┌─────────────┼─────────────┐
-             │             │             │
-             ▼             ▼             ▼
-      Qualidade de     Smart Home    Sistemas /
-       Energia            & IoT       Eletrônica
-             │             │             │
-             └─────────────┼─────────────┘
-                           ▼
-                  Dados + Automação
-                           │
-                           ▼
-                  Inteligência Artificial
-                           │
-                           ▼
-                Infraestrutura Inteligente
+```mermaid
+flowchart TB
+    ee["Engenharia Elétrica"]
+    ee --> qe["Qualidade de Energia"]
+    ee --> sh["Smart Home & IoT"]
+    ee --> se["Sistemas / Eletrônica"]
+    qe --> da["Dados + Automação"]
+    sh --> da
+    se --> da
+    da --> ia["Inteligência Artificial"] --> ii["Infraestrutura Inteligente"]
 ```
 
 Cada submódulo representa uma frente específica, mas todos compartilham conceitos e tecnologias relacionados a:
@@ -196,32 +188,17 @@ Engenharia-Elétrica
 
 A arquitetura conceitual do ecossistema é:
 
-```text
-                    REPOSITÓRIO PRINCIPAL
-                           │
-              ┌────────────┼────────────┐
-              │            │            │
-              ▼            ▼            ▼
-           QEE          Smart Home    Embedded
-              │            │            │
-              └────────────┼────────────┘
-                           ▼
-                    Aquisição de Dados
-                           │
-                           ▼
-                    Processamento
-                           │
-                           ▼
-                      IoT / Edge
-                           │
-                           ▼
-                      Automação
-                           │
-                           ▼
-                  Inteligência / IA
-                           │
-                           ▼
-                Infraestrutura Inteligente
+```mermaid
+flowchart TB
+    rp["Repositório principal"]
+    rp --> qee["QEE"]
+    rp --> sh["Smart Home"]
+    rp --> emb["Embedded"]
+    qee --> aq["Aquisição de dados"]
+    sh --> aq
+    emb --> aq
+    aq --> pr["Processamento"] --> iot["IoT / Edge"] --> au["Automação"]
+    au --> ia["Inteligência / IA"] --> ii["Infraestrutura Inteligente"]
 ```
 
 O uso de **Git submodules** permite manter cada projeto como um repositório independente, preservando seu histórico, versionamento e ciclo de desenvolvimento.
@@ -234,30 +211,19 @@ Embora os submódulos sejam independentes, existe uma relação tecnológica ent
 
 O fluxo de evolução pode ser representado por:
 
-```text
-Fenômeno físico
-      ↓
-Sensoriamento
-      ↓
-Instrumentação
-      ↓
-Aquisição
-      ↓
-Processamento
-      ↓
-Dados
-      ↓
-IoT / Comunicação
-      ↓
-Monitoramento
-      ↓
-Automação
-      ↓
-Inteligência
-      ↓
-Decisão
-      ↓
-Ação
+```mermaid
+flowchart TB
+    subgraph fis["Física e medição"]
+        f1["Fenômeno físico"] --> f2["Sensoriamento"] --> f3["Instrumentação"] --> f4["Aquisição"]
+    end
+    subgraph dad["Dados"]
+        d1["Processamento"] --> d2["Dados"] --> d3["IoT / Comunicação"] --> d4["Monitoramento"]
+    end
+    subgraph dec["Decisão"]
+        a1["Automação"] --> a2["Inteligência"] --> a3["Decisão"] --> a4["Ação"]
+    end
+    f4 --> d1
+    d4 --> a1
 ```
 
 Essa estrutura permite conectar diferentes níveis da engenharia:
@@ -292,18 +258,9 @@ As linhas de pesquisa podem posteriormente incorporar:
 
 A visão é utilizar IA sobre uma infraestrutura já capaz de **perceber, medir, comunicar e controlar** o ambiente.
 
-```text
-Sensores
-   ↓
-Dados
-   ↓
-Contexto
-   ↓
-IA
-   ↓
-Decisão
-   ↓
-Automação
+```mermaid
+flowchart LR
+    s["Sensores"] --> d["Dados"] --> c["Contexto"] --> ia["IA"] --> de["Decisão"] --> au["Automação"]
 ```
 
 ---
@@ -312,28 +269,19 @@ Automação
 
 As linhas do repositório seguem uma abordagem incremental de pesquisa e desenvolvimento:
 
-```text
-Problema
-   ↓
-Conceito
-   ↓
-Projeto
-   ↓
-Protótipo
-   ↓
-Experimentação
-   ↓
-Aquisição de dados
-   ↓
-Processamento
-   ↓
-Validação
-   ↓
-Implementação
-   ↓
-Integração
-   ↓
-Evolução
+```mermaid
+flowchart TB
+    subgraph conc["Concepção"]
+        c1["Problema"] --> c2["Conceito"] --> c3["Projeto"] --> c4["Protótipo"]
+    end
+    subgraph expe["Experimentação"]
+        e1["Experimentação"] --> e2["Aquisição de dados"] --> e3["Processamento"] --> e4["Validação"]
+    end
+    subgraph entr["Entrega"]
+        i1["Implementação"] --> i2["Integração"] --> i3["Evolução"]
+    end
+    c4 --> e1
+    e4 --> i1
 ```
 
 Essa abordagem permite preservar a origem acadêmica dos projetos sem limitar sua evolução a protótipos experimentais.
@@ -408,30 +356,20 @@ As tecnologias desenvolvidas neste ecossistema possuem aplicações potenciais e
 
 A visão do repositório é evoluir de projetos independentes de Engenharia Elétrica para um **ecossistema integrado de infraestrutura inteligente**.
 
-```text
-Engenharia Elétrica
-        ↓
-Sistemas Embarcados
-        ↓
-Sensoriamento
-        ↓
-IoT
-        ↓
-Aquisição de Dados
-        ↓
-Processamento
-        ↓
-Automação
-        ↓
-Inteligência Artificial
-        ↓
-Smart Home
-        ↓
-Smart Building
-        ↓
-Smart Grid
-        ↓
-Smart City
+```mermaid
+flowchart TB
+    subgraph base["Hardware e dados"]
+        b1["Engenharia Elétrica"] --> b2["Sistemas Embarcados"] --> b3["Sensoriamento"]
+        b3 --> b4["IoT"] --> b5["Aquisição de Dados"] --> b6["Processamento"]
+    end
+    subgraph intel["Inteligência"]
+        i1["Automação"] --> i2["Inteligência Artificial"]
+    end
+    subgraph escala["Escala"]
+        s1["Smart Home"] --> s2["Smart Building"] --> s3["Smart Grid"] --> s4["Smart City"]
+    end
+    b6 --> i1
+    i2 --> s1
 ```
 
 A longo prazo, os conhecimentos e componentes desenvolvidos em cada linha podem convergir para arquiteturas maiores de **Smart Energy, automação e infraestrutura inteligente**.
@@ -501,22 +439,11 @@ Este repositório representa uma **linha de base tecnológica** para outros proj
 
 A relação pode ser representada por:
 
-```text
-Engenharia Elétrica
-        ↓
-Sistemas Embarcados
-        ↓
-Qualidade de Energia
-        ↓
-IoT / Smart Home
-        ↓
-Automação
-        ↓
-Dados
-        ↓
-Inteligência Artificial
-        ↓
-Sistemas Inteligentes
+```mermaid
+flowchart TB
+    r1["Engenharia Elétrica"] --> r2["Sistemas Embarcados"] --> r3["Qualidade de Energia"]
+    r3 --> r4["IoT / Smart Home"] --> r5["Automação"] --> r6["Dados"]
+    r6 --> r7["Inteligência Artificial"] --> r8["Sistemas Inteligentes"]
 ```
 
 O objetivo não é transformar todos os projetos em um único sistema, mas permitir que conhecimentos, componentes e arquiteturas desenvolvidos em uma linha possam alimentar outras quando houver compatibilidade técnica.
